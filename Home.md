@@ -58,8 +58,7 @@ apiKey=YOUR_API_KEY
 ### GCM
 
 Place the staging and production `google-services.json` files in `app/src/staging` and
-`app/src/production` respectively. These are created using [a Google app]
-(https://developers.google.com/mobile/add?platform=android&cntapi=gcm).
+`app/src/production` respectively. These are created using [a Google app](https://developers.google.com/mobile/add?platform=android&cntapi=gcm).
 
 ## Genymotion
 
@@ -100,8 +99,7 @@ The plugins for Android Studio that we consider useful are:
 ## Design tips
 
 You can find common color material combinations in [MaterialUp](https://www.materialpalette.com/), which is based on
-[Google 500 colors](https://www.google.com/design/spec/style/color.html). Also, [Color Hunt]
-(http://colorhunt.co/) can be used for general color combination inspiration.
+[Google 500 colors](https://www.google.com/design/spec/style/color.html). Also, [Color Hunt](http://colorhunt.co/) can be used for general color combination inspiration.
 
 ## Warning `libpng warning: iCCP: Not recognizing known sRGB profile that has been edited` when building an APK
 
