@@ -151,7 +151,7 @@ These are not common keymaps in other IDEs and programs, and they are helpful to
 | Extract variable, field, method, constant | <kbd>⌘ ⌥ V</kbd> / <kbd>⌘ ⌥ F</kbd> / <kbd>⌘ ⌥ M</kbd> / <kbd>⌘ ⌥ C</kbd> | <kbd>Ctrl + Alt + V/F/M/C</kbd>     |
 | File structure popup                      | <kbd>⌘ F12</kbd>                                                          | <kbd>Ctrl + F12</kbd>               |
 | Generate code                             | <kbd>⌘ N</kbd>                                                            | <kbd>Alt + Insert</kbd>             |
-| Go to declaration                         | <kbd>⌘ Click</kbd, <kbd>⌘ B</kbd>                                         | <kbd>Ctrl + Click</kbd, <kbd>Ctrl + B</kbd> |
+| Go to declaration                         | <kbd>⌘ Click</kbd>, <kbd>⌘ B</kbd>                                         | <kbd>Ctrl + Click</kbd>, <kbd>Ctrl + B</kbd> |
 | Go to previous or next method             | <kbd>^ ↑</kbd> / <kbd>^ ↓</kbd>                                           | <kbd>Alt + Up/Down</kbd>            |
 | Move line up or down                      | <kbd>⌘ ⇧ ↑</kbd> / <kbd>⌘ ⇧ ↓</kbd>                                       | <kbd>Ctrl + Shift + Up/Down</kbd>   |
 | Rename                                    | <kbd>⇧ F6</kbd>                                                           | <kbd>Shift + F6</kbd>               |
