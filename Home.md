@@ -147,7 +147,7 @@ These are not common keymaps in other IDEs and programs, and they are helpful to
 
 | Description                               | Mac                                   | Non-Mac                    |
 | ------------------------------------------| ------------------------------------- | -------------------------- |
-| Cut or copy current line                  | `⌘ X` / `⌘ V`                         | `Ctrl + X/C`               |
+| Cut or copy current line                  | <kbd>⌘ X</kbd> / `⌘ V`                         | `Ctrl + X/C`               |
 | Extract variable, field, method, constant | `⌘ ⌥ V` / `⌘ ⌥ F` / `⌘ ⌥ M` / `⌘ ⌥ C` | `Ctrl + Alt + V/F/M/C`     |
 | File structure popup                      | `⌘ F12`                               | `Ctrl + F12`               |
 | Generate code                             | `⌘ N`                                 | `Alt + Insert`             |
