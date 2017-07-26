@@ -147,18 +147,18 @@ These are not common keymaps in other IDEs and programs, and they are helpful to
 
 | Description                               | Mac                                   | Non-Mac                    |
 | ------------------------------------------| ------------------------------------- | -------------------------- |
-| Cut or copy current line                  | <kbd>⌘ X</kbd> / `⌘ V`                         | `Ctrl + X/C`               |
-| Extract variable, field, method, constant | `⌘ ⌥ V` / `⌘ ⌥ F` / `⌘ ⌥ M` / `⌘ ⌥ C` | `Ctrl + Alt + V/F/M/C`     |
-| File structure popup                      | `⌘ F12`                               | `Ctrl + F12`               |
-| Generate code                             | `⌘ N`                                 | `Alt + Insert`             |
-| Go to declaration                         | `⌘ Click`, `⌘ B`                      | `Ctrl + Click`, `Ctrl + B` |
-| Go to previous or next method             | `^ ↑` / `^ ↓`                         | `Alt + Up/Down`            |
-| Move line up or down                      | `⌘ ⇧ ↑` / `⌘ ⇧ ↓`                     | `Ctrl + Shift + Up/Down`   |
-| Rename                                    | `⇧ F6`                                | `Shift + F6`               |
-| Search everywhere                         | `Double ⇧`                            | `Double Shift`             |
-| Show indention actions and quick-fixes    | `⌥ ⏎`                                 | `Alt + Enter`              |
-| Auto indent                               | `⌘ ⌥ L`                               | `Ctrl + Alt + L`           |
-| Multiple cursors for same selected text   | `^ G` / `^ ⌘ G`                       | `Alt + J`                  |
+| Cut or copy current line                  | <kbd>⌘ X</kbd> / <kbd>⌘ V</kbd>                                           | <kbd>Ctrl + X/C</kbd>               |
+| Extract variable, field, method, constant | <kbd>⌘ ⌥ V</kbd> / <kbd>⌘ ⌥ F</kbd> / <kbd>⌘ ⌥ M</kbd> / <kbd>⌘ ⌥ C</kbd> | <kbd>Ctrl + Alt + V/F/M/C</kbd>     |
+| File structure popup                      | <kbd>⌘ F12</kbd>                                                          | <kbd>Ctrl + F12</kbd>               |
+| Generate code                             | <kbd>⌘ N</kbd>                                                            | <kbd>Alt + Insert</kbd>             |
+| Go to declaration                         | <kbd>⌘ Click</kbd, <kbd>⌘ B</kbd>                                         | <kbd>Ctrl + Click</kbd, <kbd>Ctrl + B</kbd> |
+| Go to previous or next method             | <kbd>^ ↑</kbd> / <kbd>^ ↓</kbd>                                           | <kbd>Alt + Up/Down</kbd>            |
+| Move line up or down                      | <kbd>⌘ ⇧ ↑</kbd> / <kbd>⌘ ⇧ ↓</kbd>                                       | <kbd>Ctrl + Shift + Up/Down</kbd>   |
+| Rename                                    | <kbd>⇧ F6</kbd>                                                           | <kbd>Shift + F6</kbd>               |
+| Search everywhere                         | <kbd>Double ⇧</kbd>                                                       | <kbd>Double Shift</kbd>             |
+| Show indention actions and quick-fixes    | <kbd>⌥ ⏎</kbd>                                                            | <kbd>Alt + Enter</kbd>              |
+| Auto indent                               | <kbd>⌘ ⌥ L</kbd>                                                          | <kbd>Ctrl + Alt + L</kbd>           |
+| Multiple cursors for same selected text   | <kbd>^ G</kbd> / <kbd>^ ⌘ G</kbd>                                         | <kbd>Alt + J</kbd>                  ||
 
 Take into account that some may conflict with OS ones. For more, check out the [IntelliJ IDEA Default Keymap]
 (https://resources.jetbrains.com/assets/products/intellij-idea/IntelliJIDEA_ReferenceCard.pdf) or the [IntelliJ IDEA Mac
